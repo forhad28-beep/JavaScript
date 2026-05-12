@@ -1,0 +1,79 @@
+🧠 Best Project Roadmap (Recommended Order)
+Phase 1 — Fundamentals
+Counter App
+BMI Calculator
+Digital Clock
+To-Do List
+
+Phase 2 — DOM + API
+Weather App
+Quiz App
+Movie Search App
+GitHub Finder
+
+Phase 3 — Advanced JS
+Expense Tracker
+Kanban Board
+Music Player
+E-commerce Cart
+
+Phase 4 — Professional
+Chat App
+Auth System
+Blog Platform
+Full E-commerce
+
+🚀 Technologies You Should Learn Alongside
+Frontend
+HTML5
+CSS3
+Flexbox/Grid
+Responsive Design
+JavaScript Core
+ES6+
+DOM
+Async/Await
+Fetch API
+Local Storage
+Advanced
+OOP
+Modules
+WebSocket
+JWT
+Backend (Later)
+Node.js
+Express.js
+MongoDB
+Deployment
+Git/GitHub
+Vercel
+Netlify
+
+📌 Best APIs for Practice
+JSONPlaceholder
+OpenWeather API
+GitHub API
+TMDB API
+FakeStore API
+🎯 Portfolio Ready Projects (Most Important)
+
+এই ৫টা করলে strong portfolio হবে:
+
+E-commerce App
+Chat Application
+Task Management App
+Blog Platform
+AI Chatbot
+
+🛠️ Bonus Challenge Projects
+Fun + Challenging
+Snake Game
+Tic Tac Toe AI
+Chess Game
+Typing Speed Test
+URL Shortener
+Password Manager
+Screen Recorder
+Meme Generator
+PDF Generator
+Netflix Clone
